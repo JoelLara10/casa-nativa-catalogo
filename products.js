@@ -1,0 +1,8 @@
+const initialProducts = [
+{id:"CN-001",name:"Sofá Alba",category:"Sala",price:18990,material:"Bouclé marfil · madera sólida",dimensions:"230 × 95 × 78 cm",description:"Curvas suaves y textura envolvente. Una pieza protagonista para una sala serena y contemporánea.",image:"assets/sofa.webp",tag:"Destacado"},
+{id:"CN-002",name:"Comedor Olmo",category:"Comedor",price:24990,material:"Nogal natural · lino",dimensions:"150 × 150 × 76 cm",description:"Mesa circular de nogal con cuatro sillas tapizadas. Pensado para compartir y disfrutar cada encuentro.",image:"assets/comedor.webp",tag:"Colección nueva"},
+{id:"CN-003",name:"Cama Bruma",category:"Recámara",price:15990,material:"Roble natural · lino",dimensions:"Queen · 160 × 200 cm",description:"Una estructura de madera de líneas cálidas y atemporales que invita al descanso.",image:"assets/cama.webp",tag:""},
+{id:"CN-004",name:"Sillón Nube",category:"Sala",price:7490,material:"Bouclé arena",dimensions:"85 × 82 × 76 cm",description:"Silueta escultórica y tapizado suave para convertir cualquier rincón en tu espacio favorito.",image:"assets/sillon.webp",tag:"Favorito"},
+{id:"CN-005",name:"Consola Tierra",category:"Decoración",price:11990,material:"Nogal · acabado mate",dimensions:"180 × 42 × 55 cm",description:"Frentes acanalados y proporciones equilibradas. Almacenamiento discreto con carácter natural.",image:"assets/consola.webp",tag:""},
+{id:"CN-006",name:"Mesa Aura",category:"Sala",price:8990,material:"Travertino natural",dimensions:"Ø 95 × 35 cm",description:"Mesa de centro de formas orgánicas y superficie pétrea. Un detalle de diseño para tu hogar.",image:"assets/mesa.webp",tag:""}
+];
